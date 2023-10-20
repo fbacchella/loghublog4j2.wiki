@@ -134,7 +134,7 @@ And `log4j2-common.xml` should be something like
 
 As a generic rule, all additional fields sould be defined using [https://www.elastic.co/guide/en/ecs/current/index.html](http://Elastic common schema).
 
-The application logs should de defined in the context of the application, for example in `conf/Catalina/localhost/ROOT.xml`:
+The application logs should be defined in the context of the application, for example in `conf/Catalina/localhost/ROOT.xml`:
 
 ```
 <?xml version='1.0' encoding='utf-8'?>
@@ -173,6 +173,8 @@ And in `log4j2-ROOT.xml`
     </Loggers>
 </Configuration>
 ```
+
+This setup is for server 3.0 and latter, as explained at https://logging.apache.org/log4j/2.x/manual/webapp.html, so it needs `log4j-web-2.x.x.jar` to be provided in `$LOGJ2_PATH`.
 
 # Configuring the ZMQ curve key.
 
